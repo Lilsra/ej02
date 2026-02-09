@@ -1,0 +1,23 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-size: 16px;
+  font-family: Helvetica;
+  color: #333;
+  background-color: #f9f9f9;
+}
+
+.Contenedor{
+  width: 1200px;
+  margin: auto;
+  text-align: center;
+  padding: 20px;
+}
+
+.Contenido{
+  line-height: 34px;
+}
